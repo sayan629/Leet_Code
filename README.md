@@ -45,9 +45,9 @@ The goal of this repo is to:
 | Difficulty | Solved |
 |:----------:|:------:|
 | 🟢 Easy    | 73     |
-| 🟡 Medium  | 80     |
+| 🟡 Medium  | 81     |
 | 🔴 Hard    | 23     | 
-| **Total**  | 176    | 
+| **Total**  | 177    | 
 
 > *Problems Tracker — DSA!!*
 
