@@ -44,10 +44,10 @@ The goal of this repo is to:
 
 | Difficulty | Solved |
 |:----------:|:------:|
-| 🟢 Easy    | 75     |
+| 🟢 Easy    | 76     |
 | 🟡 Medium  | 82     |
 | 🔴 Hard    | 24     | 
-| **Total**  | 181    | 
+| **Total**  | 182    | 
 
 > *Problems Tracker — DSA!!*
 
